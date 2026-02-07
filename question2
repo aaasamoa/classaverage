@@ -1,0 +1,46 @@
+//to calculate the average of two scores
+public class ClassAverage {
+// calculates the average of two numbers
+    public static double add(double num1, double num2){
+        return(num1 + num2)/2;
+
+    }
+    public static void main(String[] args){
+        System.out.println("the average of the two numbers is"+" "+add(num1,num2));
+
+
+    }
+}
+
+
+
+
+//to calculate the average of three scores
+public class ClassAverage3 {
+    // calculates the average of three numbers
+    public static double avg(double num1, double num2,double num3){
+        return(num1 + num2 + num3)/3;
+    }
+    public static void main(String[] args){
+        System.out.println("the average of the three numbers is"+" "+avg(49,24,34));
+    }
+}
+
+
+
+
+//to calculate the average of an array of values
+public class ClassAverageArray {
+    // calculates the average an array numbers
+    public static void main(String[] args) {
+        double[] values= {36,67,89,34,56};
+        double sum=0.0;
+
+        for (double num: values) {
+            sum += num;
+        }
+
+            double avg = sum/values.length;
+            System.out.println("the average of the the numbers is"+" "+avg);
+        }
+    }
